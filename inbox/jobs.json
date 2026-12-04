@@ -1,5 +1,24 @@
 [
   {
+    "id": "e51f05e5533c0d89",
+    "title": "Specialist Banking Products",
+    "company": "Guber Banca",
+    "location": "20121",
+    "url": "https://www.linkedin.com/jobs/view/4496391512",
+    "description": "",
+    "source": "LinkedIn",
+    "online": true,
+    "salary": "RAL da verificare",
+    "contract": "Contratto da verificare",
+    "work_mode": "Modalità da verificare",
+    "score": 21,
+    "matched_terms": [
+      "specialist"
+    ],
+    "first_seen": "2026-12-04T06:48:23.362Z",
+    "status": "Nuova"
+  },
+  {
     "id": "466b93469b620137",
     "title": "Structured Products Specialist - Investment Solutions",
     "company": "Generali",
@@ -188,7 +207,7 @@
       "analyst"
     ],
     "first_seen": "2026-11-27T06:48:19.462Z",
-    "status": "Nuova"
+    "status": "In archivio"
   },
   {
     "id": "3a9dd1f3503a871c",

@@ -1,5 +1,26 @@
 [
   {
+    "id": "16c8d9fdbad24572",
+    "title": "Corporate Governance Specialist",
+    "company": "Openjobmetis SpA",
+    "location": "Milano",
+    "url": "https://www.linkedin.com/jobs/view/4499325809",
+    "description": "",
+    "source": "LinkedIn",
+    "online": true,
+    "salary": "RAL da verificare",
+    "contract": "Contratto da verificare",
+    "work_mode": "Modalità da verificare",
+    "score": 53,
+    "matched_terms": [
+      "corporate governance",
+      "governance",
+      "specialist"
+    ],
+    "first_seen": "2026-12-11T06:48:18.194Z",
+    "status": "Nuova"
+  },
+  {
     "id": "e51f05e5533c0d89",
     "title": "Specialist Banking Products",
     "company": "Guber Banca",
@@ -35,7 +56,7 @@
       "specialist"
     ],
     "first_seen": "2026-12-03T06:48:19.422Z",
-    "status": "Nuova"
+    "status": "In archivio"
   },
   {
     "id": "1036ea839c8cf8bc",
@@ -54,7 +75,7 @@
       "specialist"
     ],
     "first_seen": "2026-12-03T06:48:19.422Z",
-    "status": "Nuova"
+    "status": "In archivio"
   },
   {
     "id": "0324c2b13a1083bc",
@@ -73,7 +94,7 @@
       "specialist"
     ],
     "first_seen": "2026-12-03T06:48:19.422Z",
-    "status": "Nuova"
+    "status": "In archivio"
   },
   {
     "id": "83fd33ec09d18674",

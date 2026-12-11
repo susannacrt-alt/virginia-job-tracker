@@ -23,7 +23,7 @@
     "salary": "RAL da verificare",
     "contract": "Full time",
     "work_mode": "Modalità da verificare",
-    "status": "Nuova"
+    "status": "In archivio"
   },
   {
     "id": "48fb4a86c4c4c9bc",
@@ -76,7 +76,7 @@
     "salary": "RAL da verificare",
     "contract": "Full time",
     "work_mode": "Modalità da verificare",
-    "status": "Nuova"
+    "status": "In archivio"
   },
   {
     "id": "0c97daf743c103db",
@@ -101,6 +101,6 @@
     "salary": "RAL da verificare",
     "contract": "Full time",
     "work_mode": "Modalità da verificare",
-    "status": "Nuova"
+    "status": "In archivio"
   }
 ]

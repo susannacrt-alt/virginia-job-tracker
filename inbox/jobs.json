@@ -1,5 +1,46 @@
 [
   {
+    "id": "016fac66189b5f81",
+    "title": "Specialista Amministrazione Titoli",
+    "company": "Crédit Agricole Vita S.p.A. - Crédit Agricole Assicurazioni S.p.A.",
+    "location": "Milano",
+    "url": "https://www.linkedin.com/jobs/view/4495817535",
+    "description": "",
+    "source": "LinkedIn",
+    "online": true,
+    "salary": "RAL da verificare",
+    "contract": "Contratto da verificare",
+    "work_mode": "Modalità da verificare",
+    "score": 43,
+    "matched_terms": [
+      "titoli",
+      "specialist",
+      "specialista"
+    ],
+    "first_seen": "2026-12-15T06:48:27.721Z",
+    "status": "Nuova"
+  },
+  {
+    "id": "938c9ccfd54716b0",
+    "title": "Domestic Distribution Fund Employee",
+    "company": "Societe Generale Securities Services - SGSS",
+    "location": "Torino",
+    "url": "https://www.linkedin.com/jobs/view/4500023432",
+    "description": "",
+    "source": "LinkedIn",
+    "online": true,
+    "salary": "RAL da verificare",
+    "contract": "Contratto da verificare",
+    "work_mode": "Modalità da verificare",
+    "score": 52,
+    "matched_terms": [
+      "securities",
+      "fund"
+    ],
+    "first_seen": "2026-12-15T06:48:27.721Z",
+    "status": "Nuova"
+  },
+  {
     "id": "0acf86e7574e5ea8",
     "title": "IMPIEGATO/A BACK OFFICE - SETTORE BANCARIO",
     "company": "Oasi Lavoro S.p.A. - Agenzia per il lavoro",

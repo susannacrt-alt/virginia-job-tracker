@@ -1,5 +1,44 @@
 [
   {
+    "id": "d169ea657eb49c50",
+    "title": "Addetto Amministrazione Titoli",
+    "company": "Banca Finnat Euramerica",
+    "location": "Roma",
+    "url": "https://www.linkedin.com/jobs/view/4490447406",
+    "description": "",
+    "source": "LinkedIn",
+    "online": true,
+    "salary": "RAL da verificare",
+    "contract": "Contratto da verificare",
+    "work_mode": "Modalità da verificare",
+    "score": 31,
+    "matched_terms": [
+      "titoli"
+    ],
+    "first_seen": "2026-12-18T06:48:19.150Z",
+    "status": "Nuova"
+  },
+  {
+    "id": "50bac46799b9d256",
+    "title": "Custody Operations Manager, Officer",
+    "company": "State Street",
+    "location": "Milano",
+    "url": "https://www.linkedin.com/jobs/view/4497639597",
+    "description": "",
+    "source": "LinkedIn",
+    "online": true,
+    "salary": "RAL da verificare",
+    "contract": "Contratto da verificare",
+    "work_mode": "Modalità da verificare",
+    "score": 37,
+    "matched_terms": [
+      "custody",
+      "operations"
+    ],
+    "first_seen": "2026-12-18T06:48:19.150Z",
+    "status": "Nuova"
+  },
+  {
     "id": "016fac66189b5f81",
     "title": "Specialista Amministrazione Titoli",
     "company": "Crédit Agricole Vita S.p.A. - Crédit Agricole Assicurazioni S.p.A.",
@@ -78,7 +117,7 @@
       "specialist"
     ],
     "first_seen": "2026-12-11T06:48:18.194Z",
-    "status": "Nuova"
+    "status": "In archivio"
   },
   {
     "id": "e51f05e5533c0d89",

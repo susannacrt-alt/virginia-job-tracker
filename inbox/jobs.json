@@ -1,5 +1,43 @@
 [
   {
+    "id": "599cc5a0be295390",
+    "title": "Custody, Senior Associate",
+    "company": "State Street",
+    "location": "Milano, Lombardia, Italia",
+    "url": "https://www.linkedin.com/jobs/view/4497644176",
+    "description": "",
+    "source": "LinkedIn",
+    "online": true,
+    "salary": "RAL da verificare",
+    "contract": "Contratto da verificare",
+    "work_mode": "Modalità da verificare",
+    "score": 31,
+    "matched_terms": [
+      "custody"
+    ],
+    "first_seen": "2026-12-22T06:48:25.514Z",
+    "status": "Nuova"
+  },
+  {
+    "id": "9e5a7902b955aadb",
+    "title": "Addetto Alle Operations ? Servizi Finanziari",
+    "company": "Euspert",
+    "location": "Roma",
+    "url": "https://www.linkedin.com/jobs/view/4503607518",
+    "description": "",
+    "source": "LinkedIn",
+    "online": true,
+    "salary": "RAL da verificare",
+    "contract": "Contratto da verificare",
+    "work_mode": "Modalità da verificare",
+    "score": 6,
+    "matched_terms": [
+      "operations"
+    ],
+    "first_seen": "2026-12-22T06:48:25.514Z",
+    "status": "Nuova"
+  },
+  {
     "id": "19f07adb421485b0",
     "title": "Junior Fund Accountant / NAV Oversight – FIA (m/f/d)",
     "company": "Moltiply Group",

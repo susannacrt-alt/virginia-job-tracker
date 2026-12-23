@@ -1,5 +1,63 @@
 [
   {
+    "id": "09a9342845976354",
+    "title": "Direct Custody Operations Manager, Italy, Vice President",
+    "company": "State Street",
+    "location": "Milano",
+    "url": "https://www.linkedin.com/jobs/view/4500272516",
+    "description": "",
+    "source": "LinkedIn",
+    "online": true,
+    "salary": "RAL da verificare",
+    "contract": "Contratto da verificare",
+    "work_mode": "Modalità da verificare",
+    "score": 37,
+    "matched_terms": [
+      "custody",
+      "operations"
+    ],
+    "first_seen": "2026-12-23T06:48:21.521Z",
+    "status": "Nuova"
+  },
+  {
+    "id": "44cb1f9997fb8ddf",
+    "title": "Middle Office Trade Officer – Associate",
+    "company": "Crédit Agricole CIB",
+    "location": "Milano",
+    "url": "https://www.linkedin.com/jobs/view/4501190077",
+    "description": "",
+    "source": "LinkedIn",
+    "online": true,
+    "salary": "RAL da verificare",
+    "contract": "Contratto da verificare",
+    "work_mode": "Modalità da verificare",
+    "score": 31,
+    "matched_terms": [
+      "middle office"
+    ],
+    "first_seen": "2026-12-23T06:48:21.521Z",
+    "status": "Nuova"
+  },
+  {
+    "id": "67c6c576b94dc65c",
+    "title": "Accountant Specialist - Corporate & Investment Banking",
+    "company": "Banca Finint",
+    "location": "Conegliano",
+    "url": "https://www.linkedin.com/jobs/view/4496112752",
+    "description": "",
+    "source": "LinkedIn",
+    "online": true,
+    "salary": "RAL da verificare",
+    "contract": "Contratto da verificare",
+    "work_mode": "Modalità da verificare",
+    "score": 31,
+    "matched_terms": [
+      "specialist"
+    ],
+    "first_seen": "2026-12-23T06:48:21.521Z",
+    "status": "Nuova"
+  },
+  {
     "id": "599cc5a0be295390",
     "title": "Custody, Senior Associate",
     "company": "State Street",
@@ -173,7 +231,7 @@
       "specialista"
     ],
     "first_seen": "2026-12-15T06:48:27.721Z",
-    "status": "Nuova"
+    "status": "In archivio"
   },
   {
     "id": "938c9ccfd54716b0",
@@ -193,7 +251,7 @@
       "fund"
     ],
     "first_seen": "2026-12-15T06:48:27.721Z",
-    "status": "Nuova"
+    "status": "In archivio"
   },
   {
     "id": "0acf86e7574e5ea8",
@@ -926,7 +984,7 @@
     "id": "cd3db9a2f73f28bb",
     "title": "Specialist Execution Retail Trading",
     "company": "Banca Mediolanum",
-    "location": "Basiglio, Lombardia, Italia",
+    "location": "Basiglio",
     "url": "https://www.linkedin.com/jobs/view/4477558921",
     "description": "",
     "source": "LinkedIn",

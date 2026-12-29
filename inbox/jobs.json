@@ -1,5 +1,44 @@
 [
   {
+    "id": "6536b3d7cc71b238",
+    "title": "Analyst – Corporate Finance Branded & Luxury Goods",
+    "company": "Mediobanca",
+    "location": "Milano",
+    "url": "https://www.linkedin.com/jobs/view/4503112282",
+    "description": "",
+    "source": "LinkedIn",
+    "online": true,
+    "salary": "RAL da verificare",
+    "contract": "Contratto da verificare",
+    "work_mode": "Modalità da verificare",
+    "score": 46,
+    "matched_terms": [
+      "analyst"
+    ],
+    "first_seen": "2026-12-29T06:48:21.551Z",
+    "status": "Nuova"
+  },
+  {
+    "id": "647c5ebcb1d7a51c",
+    "title": "Direct Custody Operations Manager, Assistant Vice President",
+    "company": "State Street",
+    "location": "Milano",
+    "url": "https://www.linkedin.com/jobs/view/4506640575",
+    "description": "",
+    "source": "LinkedIn",
+    "online": true,
+    "salary": "RAL da verificare",
+    "contract": "Contratto da verificare",
+    "work_mode": "Modalità da verificare",
+    "score": 37,
+    "matched_terms": [
+      "custody",
+      "operations"
+    ],
+    "first_seen": "2026-12-29T06:48:21.551Z",
+    "status": "Nuova"
+  },
+  {
     "id": "09a9342845976354",
     "title": "Direct Custody Operations Manager, Italy, Vice President",
     "company": "State Street",

@@ -1,5 +1,64 @@
 [
   {
+    "id": "062d9254136d425d",
+    "title": "Middle Office Fiduciaria",
+    "company": "Grafton Recruitment",
+    "location": "Torino",
+    "url": "https://www.linkedin.com/jobs/view/4504746681",
+    "description": "",
+    "source": "LinkedIn",
+    "online": true,
+    "salary": "RAL da verificare",
+    "contract": "Contratto da verificare",
+    "work_mode": "Modalità da verificare",
+    "score": 31,
+    "matched_terms": [
+      "middle office"
+    ],
+    "first_seen": "2026-12-30T06:48:18.968Z",
+    "status": "Nuova"
+  },
+  {
+    "id": "f8fadfb9217d6ce4",
+    "title": "Custody Operations Manager, Officer",
+    "company": "State Street",
+    "location": "Milano",
+    "url": "https://www.linkedin.com/jobs/view/4506652093",
+    "description": "",
+    "source": "LinkedIn",
+    "online": true,
+    "salary": "RAL da verificare",
+    "contract": "Contratto da verificare",
+    "work_mode": "Modalità da verificare",
+    "score": 37,
+    "matched_terms": [
+      "custody",
+      "operations"
+    ],
+    "first_seen": "2026-12-30T06:48:18.968Z",
+    "status": "Nuova"
+  },
+  {
+    "id": "836ab0d80ad3e6cf",
+    "title": "Custody & Issuer Services Employee",
+    "company": "Société Générale",
+    "location": "Milano",
+    "url": "https://www.linkedin.com/jobs/view/4506150912",
+    "description": "",
+    "source": "LinkedIn",
+    "online": true,
+    "salary": "RAL da verificare",
+    "contract": "Contratto da verificare",
+    "work_mode": "Modalità da verificare",
+    "score": 47,
+    "matched_terms": [
+      "custody",
+      "issuer"
+    ],
+    "first_seen": "2026-12-30T06:48:18.968Z",
+    "status": "Nuova"
+  },
+  {
     "id": "6536b3d7cc71b238",
     "title": "Analyst – Corporate Finance Branded & Luxury Goods",
     "company": "Mediobanca",
@@ -113,7 +172,7 @@
       "custody"
     ],
     "first_seen": "2026-12-22T06:48:25.514Z",
-    "status": "Nuova"
+    "status": "In archivio"
   },
   {
     "id": "9e5a7902b955aadb",
@@ -132,7 +191,7 @@
       "operations"
     ],
     "first_seen": "2026-12-22T06:48:25.514Z",
-    "status": "Nuova"
+    "status": "In archivio"
   },
   {
     "id": "19f07adb421485b0",
@@ -1023,7 +1082,7 @@
     "id": "cd3db9a2f73f28bb",
     "title": "Specialist Execution Retail Trading",
     "company": "Banca Mediolanum",
-    "location": "Basiglio",
+    "location": "Basiglio, Lombardia, Italia",
     "url": "https://www.linkedin.com/jobs/view/4477558921",
     "description": "",
     "source": "LinkedIn",

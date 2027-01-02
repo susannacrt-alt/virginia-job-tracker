@@ -1,5 +1,44 @@
 [
   {
+    "id": "3d61b8d9867b23c0",
+    "title": "Junior Custodia e Regolamento Titoli",
+    "company": "Gruppo Cassa Centrale",
+    "location": "Trento, Trentino-Alto Adige, Italia",
+    "url": "https://www.linkedin.com/jobs/view/4505069925",
+    "description": "",
+    "source": "LinkedIn",
+    "online": true,
+    "salary": "RAL da verificare",
+    "contract": "Contratto da verificare",
+    "work_mode": "Modalità da verificare",
+    "score": 16,
+    "matched_terms": [
+      "titoli"
+    ],
+    "first_seen": "2027-01-02T06:48:21.065Z",
+    "status": "Nuova"
+  },
+  {
+    "id": "ecfe6d75e9954213",
+    "title": "Back/Middle Office Specialist (società fiduciaria)",
+    "company": "Michael Page",
+    "location": "Milano",
+    "url": "https://www.linkedin.com/jobs/view/4505737768",
+    "description": "",
+    "source": "LinkedIn",
+    "online": true,
+    "salary": "RAL da verificare",
+    "contract": "Contratto da verificare",
+    "work_mode": "Modalità da verificare",
+    "score": 37,
+    "matched_terms": [
+      "middle office",
+      "specialist"
+    ],
+    "first_seen": "2027-01-02T06:48:21.065Z",
+    "status": "Nuova"
+  },
+  {
     "id": "062d9254136d425d",
     "title": "Middle Office Fiduciaria",
     "company": "Grafton Recruitment",
